@@ -12,7 +12,7 @@ Prodejní portál vstupenek na koncerty s velkými počty akcí a velkým objeme
 
 **Uživatelé:** tisíce souběžných uživatelů, nárazy až 10 000 uživatelů za sekundu při prodeji vstupenek. 
 
-**Požadavky:**
+### Požadavky
 
 - umožnit souběžný nákup vstupenek 
 
