@@ -1,4 +1,4 @@
-# Popis a souvislosti architektury
+## Popis a souvislosti architektury
 Dokumentovaná architektura je založená pro prodejní portál vstupenek na koncerty s velkými počty akcí a velkým objemem vstupenek. 
  
 Architektura vyobrazuje systém poskytující dynamické řešení pro prodej zmíněných vstupenek za pomocí architektonického stylu „microservices“. 
