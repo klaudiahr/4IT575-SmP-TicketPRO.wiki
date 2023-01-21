@@ -5,8 +5,8 @@ Autoři: Klaudia Hrutková, Matyáš Pšenička, Jan Veverka
 
 ## Obsah repositáře
 - Popis aplikace
-- Dokumentace architektury č.1
-- Dokumentace architektury č.2
+- [Dokumentace architektury č.1](https://github.com/klaudiahr/4IT575-SmP-TicketPRO/wiki/Dokumentace-Microservices-architektury)
+- [Dokumentace architektury č.2](https://github.com/klaudiahr/4IT575-SmP-TicketPRO/wiki/Dokumentace-Event-driven-architektury)
 ## Popis aplikace
 Prodejní portál vstupenek na koncerty s velkými počty akcí a velkým objemem vstupenek potřebuje pro svou činnost pružné řešení. 
 
