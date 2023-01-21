@@ -59,7 +59,7 @@ Administrační aplikace se skládá z následujících modulů
 ## Funkcionalita
 **Požadavky**
 
-viz [Požadavky](https://github.com/klaudiahr/4IT575-SmP-TicketPRO#popis-aplikace) - požadavky vyplývají ze zadání a jsou sdíleny napříč celou semestrální prací
+viz [Požadavky](https://github.com/klaudiahr/4IT575-SmP-TicketPRO/wiki#po%C5%BEadavky) - požadavky vyplývají ze zadání a jsou sdíleny napříč celou semestrální prací
 
 ### TicketPRO E-SHOP – Use Case diagram
 
