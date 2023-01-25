@@ -2,9 +2,9 @@
 
 ## Obsah wiki
 **Dokumentace**
-- [Popis aplikace](https://github.com/klaudiahr/4IT575-SmP-TicketPRO/wiki/Popis-aplikace)
-- [Architektura č.1](https://github.com/klaudiahr/4IT575-SmP-TicketPRO/wiki/Dokumentace-Microservices-architektury)
-- [Architektura č.2](https://github.com/klaudiahr/4IT575-SmP-TicketPRO/wiki/Dokumentace-Event-driven-architektury)
+- [Popis aplikace](https://github.com/klaudiahr/4IT575-SmP-TicketPRO/wiki/1.-Popis-aplikace)
+- [Architektura č.1](https://github.com/klaudiahr/4IT575-SmP-TicketPRO/wiki/2.1-Dokumentace-Microservices-architektury)
+- [Architektura č.2](https://github.com/klaudiahr/4IT575-SmP-TicketPRO/wiki/2.2-Dokumentace-Event-driven-architektury)
 
 **Architecture decision record**
-- ADR
+- [ADR](https://github.com/klaudiahr/4IT575-SmP-TicketPRO/wiki/3.-ADR)
